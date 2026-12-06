@@ -1,0 +1,4 @@
+.header { display: flex; justify-content: center; align-items: center; gap: 16px;
+          padding: 16px; background: #153d7a; color: #fff; }
+.header h1 { margin: 0; font-size: 1.8rem; }
+.header p  { margin: 4px 0 0; color: #ffc829; }
