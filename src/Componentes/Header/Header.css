@@ -1,4 +1,30 @@
-.header { display: flex; justify-content: center; align-items: center; gap: 16px;
-          padding: 16px; background: #153d7a; color: #fff; }
-.header h1 { margin: 0; font-size: 1.8rem; }
-.header p  { margin: 4px 0 0; color: #ffc829; }
+/* Incluye al logo y título*/
+.header{
+    background-color: var(--azul-oscuro);
+    color: var(--blanco); 
+    padding: 1.2rem 1rem; 
+}
+
+.header-contenido { 
+    display: flex;  
+    align-items: center; 
+    max-width: var(--ancho);
+    margin: 0 auto;
+    gap: 1rem;
+    
+}
+
+.header img { 
+    width: 48px; 
+    height: 48px; 
+} 
+
+.header h1 { 
+    font-size: 1.4rem; 
+    line-height: 1.2;
+}
+
+.header p  { 
+    font-size: 0.8rem; 
+    color: var(--amarillo); 
+}

@@ -1,3 +1,18 @@
-.navbar { display: flex; justify-content: center; background: #2a8cc9; }
-.navbar a { padding: 12px 20px; color: #fff; text-decoration: none; }
-.navbar a:hover, .navbar a.active { background: #153d7a; color: #ffc829; }
+.navbar { 
+    display: flex; 
+    flex-wrap: wrap;
+    justify-content: center; 
+    background-color: var(--azul-medio); 
+}
+
+.navbar a { 
+    padding: 10px 18px; 
+    color: var(--blanco); 
+    font-size: 0.85rem;
+    text-decoration: none; 
+}
+
+.navbar a:hover, .navbar a.active { 
+    background: var(--azul-oscuro); 
+    color: var(--amarillo); 
+}
