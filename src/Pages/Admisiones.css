@@ -1,0 +1,62 @@
+.admisiones-top {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    align-items: center;
+}
+
+/* Contenedor de la imagen y el título */
+.admisiones-cuadro {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+}
+
+.admisiones-img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    object-position: top;
+    display: block;
+}
+
+/* Título con fondo de color translúcido*/
+.admisiones-cuadro h2 {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color:rgba(22, 58, 112, 0.78);
+    color: var(--blanco);
+    text-align: center;
+    padding: 0.5em 1.25em;
+}
+
+.admisiones-pasos {
+    padding-left: 1.25rem;
+    line-height: 1.8;
+}
+
+.tabla-documentos {
+    width: 100%;
+    border-collapse: collapse; /* Fusiona los bordes vecinos en una sola línea */
+    background-color: var(--blanco);
+}
+
+/* Estilos de las celdas de encabezado */
+.tabla-documentos th {
+    background-color: var(--azul-oscuro);
+    color: var(--blanco);
+    text-align: left;
+    padding: 0.75rem;
+    border-right: 1px solid #e2e8f0;
+    
+}
+
+/* Estilos de las celdas de datos */
+.tabla-documentos td {
+    padding: 0.75rem;
+    border-bottom: 1px solid #e2e8f0;
+    border-right: 1px solid #e2e8f0;
+}
