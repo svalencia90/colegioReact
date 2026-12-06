@@ -1,0 +1,24 @@
+/* Contenedor de las tarjetas de los programas */
+.tarjeta-programa {
+    background-color: var(--blanco);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* Estilo de la imagen de cada tarjeta */
+.programa-img {
+    object-fit: cover;
+    display: block;
+    width: 100%;
+    height: 240px;
+}
+
+/* Información de cada programa */
+.programa-info {
+    padding: 1em;
+}
+
+.tarjeta-programa--subtitulo {
+    color: var(--azul-oscuro);
+}
