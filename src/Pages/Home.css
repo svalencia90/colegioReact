@@ -1,0 +1,54 @@
+.home {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Banner de bienvenida */
+.hero {
+    background-color: var(--azul-oscuro);
+    color: var(--blanco);
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 2rem;
+}
+
+/* Imagen panorámica */
+.hero-img{
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover; /* Mantiene la proporción de la imagen */
+    display: block; /* Elimina una pequeña franja vacía debajo de la imagen*/
+}
+
+.hero-texto {
+    padding: 1.5rem;
+    font-size: 0.85rem;
+}
+
+.hero-texto p{
+    margin: 0.75rem 0 1.25rem;
+}
+
+/* Información adicional del Home */
+
+.subtitulo {
+    color: var(--azul-oscuro);
+    margin-bottom: 1rem;
+}
+
+/* Contenedor de las tarjetas */
+.tarjetas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    margin-bottom: 1.5rem;
+    gap: 1rem;
+}
+
+.tarjeta {
+    background-color: var(--blanco);
+    border-radius: 8px;
+    border-top: 4px solid var(--amarillo);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    padding: 1em;
+}
+
