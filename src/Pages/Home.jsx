@@ -6,15 +6,17 @@ import "./Home.css";
 const Home = () => {
   return (
     <div className="home">
-      <div className="hero">
-        <img src={panoramica} alt="Fachada de colegio" className="hero-img" />
-        <div className="hero-texto">
-          <h2>Bienvenidos al Colegio Horizonte</h2>
-          <p>
-            Más de 25 años formando niños y jóvenes con valores, ciencia y
-            tecnología.
-          </p>
-          <Link to="/Admisiones" className="boton"> Inscribete ahora</Link>
+      <div className="hero-contenedor">
+        <div className="hero">
+          <img src={panoramica} alt="Fachada de colegio" className="hero-img" />
+          <div className="hero-texto">
+            <h2>Bienvenidos al Colegio Horizonte</h2>
+            <p>
+              Más de 25 años formando niños y jóvenes con valores, ciencia y
+              tecnología.
+            </p>
+            <Link to="/Admisiones" className="boton"> Inscríbete ahora</Link>
+          </div>
         </div>
       </div>
 
@@ -34,7 +36,7 @@ const Home = () => {
 
         <article className="tarjeta">
           <h4>Formación integral</h4>
-          <p>Arte, deporte y convivencia como parte el día a día</p>
+          <p>Arte, deporte y convivencia como parte del día a día</p>
         </article>
 
       </div>

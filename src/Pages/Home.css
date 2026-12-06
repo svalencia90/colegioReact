@@ -3,34 +3,40 @@
     flex-direction: column;
 }
 
-/* Banner de bienvenida */
-.hero {
-    background-color: var(--azul-oscuro);
-    color: var(--blanco);
+/* Contenedor del banner de bienvenida */
+.hero-contenedor{
+    position: relative; 
     border-radius: 12px;
     overflow: hidden;
-    margin-bottom: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Texto del banner con franja traslúcida sobre la imagen */
+.hero-texto {
+    position: absolute; 
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    font-size: 0.85rem;
+    padding: 1rem 1.25rem;
+    color: var(--blanco);
+    background-color: rgba(22, 58, 112, 0.78);
 }
 
 /* Imagen panorámica */
 .hero-img{
     width: 100%;
-    max-height: 300px;
+    max-height: 400px;
     object-fit: cover; /* Mantiene la proporción de la imagen */
     display: block; /* Elimina una pequeña franja vacía debajo de la imagen*/
-}
-
-.hero-texto {
-    padding: 1.5rem;
-    font-size: 0.85rem;
 }
 
 .hero-texto p{
     margin: 0.75rem 0 1.25rem;
 }
 
-/* Información adicional del Home */
 
+/* Información adicional del Home */
 .subtitulo {
     color: var(--azul-oscuro);
     margin-bottom: 1rem;
@@ -40,7 +46,6 @@
 .tarjetas-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    margin-bottom: 1.5rem;
     gap: 1rem;
 }
 
