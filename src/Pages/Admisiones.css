@@ -42,6 +42,8 @@
     width: 100%;
     border-collapse: collapse; /* Fusiona los bordes vecinos en una sola línea */
     background-color: var(--blanco);
+    border-radius: 8px;
+    overflow: hidden;
 }
 
 /* Estilos de las celdas de encabezado */
@@ -51,7 +53,6 @@
     text-align: left;
     padding: 0.75rem;
     border-right: 1px solid #e2e8f0;
-    
 }
 
 /* Estilos de las celdas de datos */
